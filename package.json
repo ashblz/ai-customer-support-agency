@@ -1,0 +1,9 @@
+{
+  "name": "ai-customer-support-agency",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["client", "server"],
+  "scripts": {
+    "seed": "npm run seed --workspace server"
+  }
+}

@@ -1,0 +1,6 @@
+{
+  "name": "AI Customer Support Agency",
+  "image": "mcr.microsoft.com/devcontainers/javascript-node:1-24-bookworm",
+  "forwardPorts": [5173, 4000],
+  "postCreateCommand": "npm install"
+}
